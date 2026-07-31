@@ -1,0 +1,5 @@
+<launch>
+  <node pkg="fundamental" type="gpsimu" name="gpsimu" output="screen"/>
+  <node pkg="fundamental" type="egoVehicleMarker" name="ego_vehicle_marker" output="screen"/>
+  <node pkg="fundamental" type="globalPathPub" name="global_path_pub" output="screen"/>
+</launch>

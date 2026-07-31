@@ -1,0 +1,8 @@
+<launch>
+  <include file="$(find fundamental)/launch/fundamental.launch"/>
+  <node pkg="perception" type="svm" name="svm" output="screen"/>
+  <node pkg="perception" type="findParkingSpace.py" name="find_parking_space" output="screen"
+        launch-prefix="/home/minchan/miniconda3/envs/parking-obb-gpu/bin/python"/>
+  <node pkg="perception" type="ego_occ_grid" name="ego_occ_grid" output="screen"/>
+  <node pkg="rviz" type="rviz" name="rviz" args="-d $(find perception)/rviz/perception.rviz"/>
+</launch>
